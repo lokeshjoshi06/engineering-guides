@@ -1,0 +1,5 @@
+title: "Lokesh Joshi — Engineering Guides"
+description: "Production notes on .NET, SQL Server, PostgreSQL, Azure, and AI Agents."
+theme: minima
+plugins:
+  - jekyll-seo-tag
