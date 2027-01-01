@@ -3,7 +3,7 @@ title: "Why Guid.CreateVersion7() (.NET 9+) Still Fragments SQL Server Indexes"
 description: "Fix UUIDv7 B-tree page splits in SQL Server 2022/2025 vs PostgreSQL, plus the PK UUID vs FK VARCHAR implicit cast trap."
 ---
 
-<img src="/engineering-guides/uuid_traps_sql_postgres_2026.png" alt="UUIDv7 SQL Server vs PostgreSQL byte order traps" style="max-width:100%;height:auto;border-radius:8px;margin:16px 0;" />
+<img src="/uuid_traps_sql_postgres_2026.png" alt="UUIDv7 SQL Server vs PostgreSQL byte order traps" style="max-width:100%;height:auto;border-radius:8px;margin:16px 0;" />
 
 Switching from `Guid.NewGuid()` (UUIDv4) to `Guid.CreateVersion7()` (UUIDv7) fixes B-tree page splits in **PostgreSQL** out of the box—but it **does not** automatically stop index fragmentation in **SQL Server** (`2022` / `2025`).
 
